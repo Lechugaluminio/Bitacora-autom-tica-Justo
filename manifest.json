@@ -1,0 +1,14 @@
+{
+  "name": "Bitácora Justo",
+  "short_name": "Bitácora",
+  "description": "Registro de pedidos de reparto en bicicleta con un botón.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f4f4f0",
+  "theme_color": "#111827",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
